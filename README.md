@@ -1,21 +1,34 @@
-# Red954
+![Red954 — Applications, photo et jeux vidéo](./red954.svg)
 
-**Systèmes et réseaux · Automatisation · Photographie**
+Je crée des outils pour gagner du temps et j’explore des idées de jeux pour en perdre un peu, avec plaisir.
 
-Je travaille sur des outils Windows qui simplifient les tâches répétitives. La photographie me donne un terrain d’essai concret : comment ranger des milliers de fichiers sans perdre un original ?
+**[Découvrir PhotoClasse ↓](#photoclasse)**　 · 　[Les prochaines idées](#en-exploration)　 · 　[Mes dépôts publics ↗](https://github.com/Red954?tab=repositories)
 
 ## PhotoClasse
 
-Application Windows en développement pour réunir des photos dispersées sur plusieurs disques. Le traitement se fait sur le PC, sans compte ni abonnement.
+`En développement`　`Windows`　`Hors ligne`
 
-| Explorer | Classer | Vérifier |
-| --- | --- | --- |
-| Parcourir les sous-dossiers et repérer les doublons. | Filtrer les photos et prévisualiser le rangement par date. | Comparer les copies aux originaux par empreinte SHA-256. |
+**Dix ans de photos, trois disques et des centaines de fichiers nommés IMG_0001. Par où commencer ?**
 
-Le principe auquel je tiens : **voir ce qui va changer avant de confirmer la copie**.
+C’est le problème qui m’a donné envie de créer PhotoClasse. L’application parcourt les sous-dossiers, repère les doublons et affiche le classement proposé avant la première copie.
 
-## Mon environnement de travail
+| Avant | Après |
+| --- | --- |
+| `Carte A/IMG_0001.jpg` | `2025/08/IMG_0001.jpg` |
+| `Disque B/IMG_0001.jpg` | `2025/08/IMG_0001_2.jpg` |
 
-- **Développement** · Python, PySide6 et SQLite
-- **Administration** · Windows, Linux et PowerShell
-- **Infrastructure de test** · Proxmox, Docker et réseaux virtuels
+*Exemple avec deux photos différentes prises le même mois.* Les deux sont conservées. Chaque copie est vérifiée par empreinte SHA-256, directement sur le PC.
+
+## En exploration
+
+- **Applications et utilitaires** — Simplifier les tâches répétitives, comme renommer une série de fichiers avec un aperçu avant validation.
+- **Photographie** — Imaginer des outils qui facilitent le passage de la carte mémoire à la sélection finale.
+- **Jeux et mini-jeux** — Commencer par une mécanique simple, une partie courte et une bonne raison de rejouer.
+
+## Disponibilité
+
+Je prévois des projets gratuits et d’autres payants. Pour chaque sortie, je préciserai les plateformes compatibles, le tarif et le lien de téléchargement.
+
+---
+
+**Outils de travail**　`Python`　`PySide6`　`SQLite`　`PowerShell`
