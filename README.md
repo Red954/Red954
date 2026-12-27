@@ -6,7 +6,11 @@ Je crée des outils pour gagner du temps et j’explore des idées de jeux pour 
 
 ## PhotoClasse
 
-`En développement`　`Windows`　`Hors ligne`
+`Windows x64`　`Hors ligne`　`Sans abonnement`
+
+> **Tests privés en cours.** La version stable de PhotoClasse n’est pas encore disponible au téléchargement.
+
+### De la carte mémoire aux archives
 
 **Dix ans de photos, trois disques et des centaines de fichiers nommés IMG_0001. Par où commencer ?**
 
