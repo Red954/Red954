@@ -2,16 +2,16 @@
 <title id="title">Red954 — Applications, photo et jeux vidéo</title>
 <defs>
 <linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#101421"/><stop offset="1" stop-color="#1e2544"/></linearGradient>
-<linearGradient id="red" x2=".8" y2="1"><stop stop-color="#ff856d"/><stop offset="1" stop-color="#fe435d"/></linearGradient>
+<linearGradient id="red" x2=".8" y2="1"><stop stop-color="#ff5a3c"/><stop offset="1" stop-color="#ff2800"/></linearGradient>
 <pattern id="mesh" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#8799da" opacity=".4"/></pattern>
 </defs>
 <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
 <rect x="540" y="16" width="640" height="288" fill="url(#mesh)"/>
-<g font-family="DejaVu Sans,Arial,sans-serif"><text x="56" y="178" font-size="112" letter-spacing="-6" font-weight="bold" fill="#fafaff">Red<tspan fill="#ff626d">954</tspan></text>
+<g font-family="DejaVu Sans,Arial,sans-serif"><text x="56" y="178" font-size="112" letter-spacing="-6" font-weight="bold" fill="#fafaff">Red<tspan fill="#ff2800">954</tspan></text>
 <text x="64" y="238" font-size="23" font-weight="bold" letter-spacing="2" fill="#d5ddf7">APPLICATIONS  ·  PHOTO  ·  JEUX</text></g>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
 <path d="M568 229C697 383 1130 246 1138 94C1143 9 927 10 725 88" stroke="#6374ad" stroke-width="2"/>
 <g transform="translate(610 85) rotate(-12 90 71)" stroke="#a8b8ff" stroke-width="6"><rect width="188" height="142" rx="17" fill="#222c53"/><path d="M0 37H188"/><path d="M20 19h1m15 0h1m15 0h1" stroke-width="9"/><path d="M37 68l24 21-24 21m43-1h38" stroke="#fafaff" stroke-width="9"/></g>
 <g transform="translate(784 61) rotate(9 103 85)"><rect y="9" width="208" height="170" rx="36" fill="#090e1f"/><rect width="208" height="170" rx="36" fill="url(#red)"/><circle cx="101" cy="87" r="62" fill="#151c35" stroke="#ffb39e" stroke-width="5"/><circle cx="101" cy="87" r="43" stroke="#899ff5" stroke-width="6"/><circle cx="101" cy="87" r="28" fill="#29376a"/><path d="M80 80q5-14 19-16" stroke="white" stroke-width="7"/><circle cx="175" cy="26" r="7" fill="white"/></g>
-<g transform="translate(948 146) rotate(-10 101 62)"><path d="M53 5Q21 5 13 44L2 103C-5 147 31 154 52 128L72 102H132L152 128C173 154 209 147 202 103L191 44Q183 5 151 5Z" fill="#e3eaff" stroke="#121933" stroke-width="7"/><path d="M38 57h38M57 38v38" stroke="#1c274d" stroke-width="14"/><circle cx="141" cy="64" r="11" fill="#5665c1"/><circle cx="166" cy="42" r="11" fill="#f0445c"/></g>
+<g transform="translate(948 146) rotate(-10 101 62)"><path d="M53 5Q21 5 13 44L2 103C-5 147 31 154 52 128L72 102H132L152 128C173 154 209 147 202 103L191 44Q183 5 151 5Z" fill="#e3eaff" stroke="#121933" stroke-width="7"/><path d="M38 57h38M57 38v38" stroke="#1c274d" stroke-width="14"/><circle cx="141" cy="64" r="11" fill="#5665c1"/><circle cx="166" cy="42" r="11" fill="#ff2800"/></g>
 <path d="M1075 50v36m-18-18h36M682 246v24m-12-12h24" stroke="#ffad89" stroke-width="5"/></g></svg>

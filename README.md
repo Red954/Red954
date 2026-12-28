@@ -41,9 +41,8 @@ Les deux photos sont conservées. La seconde reçoit un suffixe pour éviter d�
 
 ## En exploration
 
-- **Applications et utilitaires** — Simplifier les tâches répétitives, comme renommer une série de fichiers avec un aperçu avant validation.
-- **Photographie** — Imaginer des outils qui facilitent le passage de la carte mémoire à la sélection finale.
-- **Jeux et mini-jeux** — Commencer par une mécanique simple, une partie courte et une bonne raison de rejouer.
+- **Utilitaires Windows** — Renommer une série de fichiers avec un aperçu avant validation.
+- **Mini-jeux** — Une mécanique simple, des parties courtes.
 
 ---
 
